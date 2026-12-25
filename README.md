@@ -1,6 +1,6 @@
 # wowbarbersa.com
 
-Website for WOW San Antonio, a Korean barber inside Mallorca Salon Studios,
+Website for WOW San Antonio, a Korean barber,
 2947 Thousand Oaks Dr #5, San Antonio, TX 78247.
 
 - Static single page: `index.html` + `img/`
